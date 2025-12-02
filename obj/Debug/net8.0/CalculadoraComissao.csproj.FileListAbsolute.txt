@@ -1,0 +1,14 @@
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\bin\Debug\net8.0\CalculadoraComissao.exe
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\bin\Debug\net8.0\CalculadoraComissao.deps.json
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\bin\Debug\net8.0\CalculadoraComissao.runtimeconfig.json
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\bin\Debug\net8.0\CalculadoraComissao.dll
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\bin\Debug\net8.0\CalculadoraComissao.pdb
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.AssemblyInfoInputs.cache
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.AssemblyInfo.cs
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.csproj.CoreCompileInputs.cache
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.dll
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\refint\CalculadoraComissao.dll
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.pdb
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\CalculadoraComissao.genruntimeconfig.cache
+C:\Users\Ivo Ramos\source\repos\CalculadoraComissao\CalculadoraComissao\obj\Debug\net8.0\ref\CalculadoraComissao.dll
